@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Mac
+.DS_Store
+
+# Large Data
+# Ignoring 1GB+ dataset to prevent git errors
+backend/datasets/swm_trialA_1k_clean.csv
+
+# Logs
+*.log
